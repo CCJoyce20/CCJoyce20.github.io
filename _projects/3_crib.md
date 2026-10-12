@@ -2,7 +2,7 @@
 layout: page
 title: "CRIB: Can Robots Handle Infants?"
 description: "Clinical Robotics for the Infant Bedside: benchmarking robots against the clinical safety limits for handling babies (project lead; first author, submitted to ICRA 2027)"
-img: assets/img/projects/ric_pickup.jpg
+img: assets/img/projects/crib_pickup.jpg
 date_range: 2024 to 2026
 importance: 3
 category: research
@@ -26,7 +26,7 @@ We picked two interventions that fail in completely different ways:
 
 <div class="row justify-content-center">
     <div class="col-sm-9">
-        {% include figure.liquid loading="eager" path="assets/img/projects/ric_pickup.jpg" title="Safe and unsafe pickup" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/projects/crib_pickup.jpg" title="Safe and unsafe pickup" class="img-fluid rounded z-depth-1" %}
         <div class="caption">Top: head–torso pitch beyond the clinical limit, compromising the airway. Bottom: a lift within limits, the hand supporting both neck and back.</div>
     </div>
 </div>
@@ -40,11 +40,11 @@ We picked two interventions that fail in completely different ways:
 
 <div class="row justify-content-center">
     <div class="col-sm-4">
-        {% include figure.liquid loading="lazy" path="assets/img/projects/ric_cpap_setup.jpg" title="CPAP repositioning setup" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="lazy" path="assets/img/projects/crib_cpap_setup.jpg" title="CPAP repositioning setup" class="img-fluid rounded z-depth-1" %}
         <div class="caption">Top: the CPAP mask on the infant manikin. Bottom: the arm-mounted mask approaching the instrumented face.</div>
     </div>
     <div class="col-sm-4">
-        {% include figure.liquid loading="lazy" path="assets/img/projects/ric_zones.jpg" title="Facial safety zones" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="lazy" path="assets/img/projects/crib_zones.jpg" title="Facial safety zones" class="img-fluid rounded z-depth-1" %}
         <div class="caption">The safety map: red exclusion zones over the eyes and mouth, and the nasal target the mask must reach.</div>
     </div>
 </div>
@@ -57,7 +57,7 @@ For CPAP, I rebuilt a clinical infant nasal mask so it could measure what it doe
 
 <div class="row justify-content-center">
     <div class="col-sm-8">
-        {% include figure.liquid loading="lazy" path="assets/img/projects/ric_mask_force.jpg" title="Instrumented mask, safe vs. excessive force" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="lazy" path="assets/img/projects/crib_mask_force.jpg" title="Instrumented mask, safe vs. excessive force" class="img-fluid rounded z-depth-1" %}
         <div class="caption">The instrumented mask seated with a safe level of force (left) and pressing too hard (right).</div>
     </div>
 </div>
@@ -66,8 +66,8 @@ We benchmarked four ways of doing each task: **direct human handling** (ten care
 
 <div class="row justify-content-center">
     <div class="col-sm-9">
-        {% include figure.liquid loading="lazy" path="assets/img/projects/ric_pipeline.png" title="CRIB system pipeline" class="img-fluid rounded z-depth-1" %}
-        <div class="caption">The pipeline: OptiTrack tracks the manikin and computes the safety quantities; teleoperated demonstrations become training data; the learned policy runs on the robot and is scored against the same limits.</div>
+        {% include figure.liquid loading="lazy" path="assets/img/projects/crib_pipeline.png" title="CRIB system pipeline" class="img-fluid rounded z-depth-1" %}
+        <div class="caption">The pipeline: teleoperated demonstrations are recorded with the safety quantities (OptiTrack pose for pickup, mask contact force for CPAP), an ACT policy is trained on them, and every condition is scored against the same clinical limits.</div>
     </div>
 </div>
 
@@ -87,7 +87,7 @@ We benchmarked four ways of doing each task: **direct human handling** (ten care
 
 <div class="row justify-content-center">
     <div class="col-sm-10">
-        {% include figure.liquid loading="lazy" path="assets/img/projects/ric_traces.jpg" title="Single-trial safety traces" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid loading="lazy" path="assets/img/projects/crib_traces.jpg" title="Single-trial safety traces" class="img-fluid rounded z-depth-1" zoomable=true %}
         <div class="caption">One safety quantity per panel. (a) A novice-teleoperated pickup crossing the neck-angle limit within a second of load transfer. (b) A pickup crossing the acceleration limit. (c) The policy's characteristic CPAP failure, one nasal site overloaded while the opposite barely makes contact, against (d) a safe expert placement.</div>
     </div>
 </div>
