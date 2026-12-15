@@ -24,13 +24,11 @@ latest_posts:
   enabled: false
 ---
 
-**Seeking a medical robotics R&D / New Product Development internship, available January–September 2027.** ([resume](/assets/pdf/CalvinJoyce_Resume.pdf) · [CV](/assets/pdf/CalvinJoyce_CV.pdf))
+**Seeking a medical robotics R&D internship in controls, autonomy, or robot learning, available early to mid 2027.** ([resume](/assets/pdf/CalvinJoyce_Resume.pdf) · [CV](/assets/pdf/CalvinJoyce_CV.pdf))
 
-I build robots that physically interact with people, and the hard part isn't the motion, it's the contact.
+I want to develop medical robots that help people who can't help themselves.
 
-At UC San Diego's [ARCLab](https://ucsdarclab.com) (advisor: Prof. Michael Yip), I lead **PHABS**, a handheld haptic device that lets a teleoperator feel the force between their two hands, and led **CRIB**, which benchmarked robots against the clinical safety limits for handling infants; both are first-author ICRA 2027 submissions. I'm a co-author on the first [*Nature* study of humanoid robots in surgery](https://doi.org/10.1038/s41586-026-10796-x), and my redesigned camera mount fields a Phase II neonatal monitoring trial at Mount Sinai.
-
-I started in mechanical design and now work up the stack: autonomy, controls, and robot learning, deployed on real hardware.
+I'm a master's student in Prof. Michael Yip's [ARCLab](https://ucsdarclab.com) at UC San Diego, where I lead **PHABS** (haptic teleoperation) and led **CRIB** (robots handling infants), both first-author ICRA 2027 submissions. I also train policies that steer continuum robots through patient anatomy (ARPA-H), and I'm a co-author on the first [*Nature* study of humanoid robots in surgery](https://doi.org/10.1038/s41586-026-10796-x).
 
 ### Why this work
 

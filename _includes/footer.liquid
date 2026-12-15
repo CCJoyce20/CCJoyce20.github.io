@@ -9,6 +9,13 @@
 {% endif %}
 
 <style>
+  /* Body text is weight 300, so the browser's "bolder" only reaches 400 and bold
+     barely shows, especially in dark mode. Force real bold. */
+  strong,
+  b {
+    font-weight: 700;
+  }
+
   /* Section headings (publication years, project categories): the theme renders
      these in the faint divider grey, which is hard to read. Use real text color. */
   .publications h2.bibliography,
