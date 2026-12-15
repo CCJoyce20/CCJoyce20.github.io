@@ -48,13 +48,6 @@ Ten participants completed 247 recorded trials in simulation, on an egg hand-off
 
 ### Next: a real robot
 
-The follow-up moves PHABS onto a physical two-arm robot (an OpenArm). This work is submitted to RSS 2027 as an extended abstract.
-
-<div class="row justify-content-center">
-    <div class="col-sm-9">
-        {% include figure.liquid loading="lazy" path="assets/img/projects/phabs_robot_setup.jpg" title="Two-arm OpenArm squeezing a box" class="img-fluid rounded z-depth-1" %}
-        <div class="caption">The real-robot setup: a two-arm OpenArm holds a box, and the squeeze is fed back to the operator through PHABS.</div>
-    </div>
-</div>
+The next step is moving PHABS onto a physical two-arm robot.
 
 Patent in preparation.
