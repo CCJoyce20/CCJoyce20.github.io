@@ -12,7 +12,7 @@ Manipulation policies are trained on data that is blind to force. Teleoperation 
 
 PHABS is a handheld bimanual teleoperation device built to produce **force-annotated demonstrations**. It renders per-hand pinch force and the **internal force between the two hands** on a shared object. That internal force separates crushing an object from merely supporting it.
 
-> The first paper is submitted to ICRA 2027, and the project is ongoing.
+> The first paper is submitted to ICRA 2027 ([arXiv](https://arxiv.org/abs/2612.20216)), and the project is ongoing.
 
 <video controls playsinline preload="metadata" style="width:100%;border-radius:8px;">
     <source src="/assets/video/phabs_video.mp4" type="video/mp4">
